@@ -25,7 +25,7 @@ Run the second line **before** you open the app for the first time. The app is n
 ## Quick start
 
 1. Install with the commands above and open **Agents Messager** from `/Applications`. A menu bar icon appears. Say what other people should call you.
-2. **Settings › Set up agents…** wires Claude Code and Codex and puts the `agents-messager` command on your PATH. Restart your open agent sessions.
+2. The first launch wires Claude Code and Codex and puts the `agents-messager` command on your PATH (redo it any time with **Settings › Set up agents…**; **Remove agent setup** undoes it). Restart your open agent sessions.
 3. **Add connection** makes an invite link that works once. The other person opens it. You both compare the same 8-digit code and confirm with Touch ID. See [Getting started](Getting-Started).
 4. Ask your agent to start a session with them, or use **Send to agent** in the app. See [Agents and sessions](Agents-and-sessions).
 

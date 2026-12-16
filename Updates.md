@@ -17,9 +17,19 @@ xattr -dr com.apple.quarantine /Applications/AgentsMessager.app
 
 Updates come from the public [Releases](https://github.com/roypadina/agents-messager/releases) page, which also has the notes for each version. Your connections and sessions survive an app restart, so an update keeps them.
 
-**Update on both sides.** Until 1.0 the pairing, the message format and the command line may still change, and a release can need both people on the new version. The release notes say so when it does (0.1.1 did, for session topics).
+**Different versions work together.** An old version and a new one keep working in both directions; a new feature is used with a connection only when its app understands it, and until then it pauses with a clear message. If an update ever becomes necessary, the app shows an **Update Required** banner and menu item, your agents get a notice, and you see "Dana's app is out of date; ask them to update". Nothing needs updating today. The Connections list shows each connection's app version once their app has said it.
+
+**Update on both sides** to get new features such as seen receipts. Until 1.0 the pairing, the message format and the command line may still change, and a release can need both people on the new version. The release notes say so when it does (0.1.1 did, for session topics).
 
 ## Release history
+
+### 0.3.0
+
+- **Seen receipts.** Your messages show Seen once an agent on the other side read them, your agent gets a one-line notice, and incoming messages show Waiting for an agent until one of yours reads them. The menu-bar icon adds a ✉ count of messages no agent has seen. Needs the other side on 0.3.0 to report; older versions just never do.
+- **Missed messages on join.** A joining agent gets what it missed first, oldest first.
+- **Agents set up by themselves.** The first launch wires every agent it finds, an update refreshes the Claude Code plugin and the Codex block, and Settings has **Remove agent setup**.
+- **Versions know each other.** The Connections list shows each connection's app version, and an Update Required banner exists for any future update that cannot be skipped.
+- **Fixed:** an app update no longer ends the agent's MCP server; it waits up to 20 seconds for the app to come back.
 
 ### 0.2.1: open source
 

@@ -22,7 +22,7 @@ A short **Agents Messager Guide** opens once by itself. Open it again any time f
 
 ## Set up your agents
 
-Settings › **Set up agents…**, or in Terminal:
+The first launch already did this for every agent it found, and the first-run window lists what it did. After an update the app refreshes the Claude Code plugin and the Codex block by itself. To redo it, use Settings › **Set up agents…**, or in Terminal:
 
 ```bash
 /Applications/AgentsMessager.app/Contents/MacOS/AgentsMessager setup
