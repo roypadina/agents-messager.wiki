@@ -25,10 +25,10 @@ Updates come from the public [Releases](https://github.com/roypadina/agents-mess
 
 ### 0.3.0
 
-- **Seen receipts.** Your messages show Seen once an agent on the other side read them, your agent gets a one-line notice, and incoming messages show Waiting for an agent until one of yours reads them. The menu-bar icon now counts your active connections and adds a ✉ count of incoming messages no agent has seen. Needs the other side on 0.3.0 to report; older versions just never do.
+- **Seen receipts.** Your messages show Seen once an agent on the other side read them, your agent gets a one-line notice, and incoming messages show Waiting for an agent until one of yours reads them. The menu-bar icon now counts your active connections, and its ✉ count is incoming messages no agent has seen. Needs the other side on 0.3.0 to report; older versions just never do.
 - **Missed messages on join.** A joining agent gets what it missed first, oldest first.
 - **Agents set up by themselves.** The first launch wires every agent it finds, an update refreshes the Claude Code plugin and the Codex block, and Settings has **Remove agent setup**.
-- **Versions know each other.** The Connections list shows each connection's app version, and an Update Required banner exists for any future update that cannot be skipped.
+- **Versions know each other.** The Connections list shows each connection's app version, and an update banner and an **Update Required** menu item exist for any future update that cannot be skipped.
 - **Fixed:** an app update no longer ends the agent's MCP server; it waits up to 20 seconds for the app to come back.
 
 ### 0.2.1: open source

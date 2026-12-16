@@ -33,7 +33,7 @@ Run the second line **before** you open the app for the first time. The app is n
 
 ## Release status
 
-Versions 0.1.0 to 0.1.2 were **BETA** releases. **0.2.0 is the first full release**, and 0.2.1 made it open source. The pairing, the message format and the command line may still change before 1.0; when they do, both people need to update. See [Updates](Updates).
+Versions 0.1.0 to 0.1.2 were **BETA** releases. **0.2.0 is the first full release**, and 0.2.1 made it open source. Different versions keep working together. See [Updates](Updates).
 
 ## Support
 
