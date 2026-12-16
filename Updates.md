@@ -23,6 +23,11 @@ Updates come from the public [Releases](https://github.com/roypadina/agents-mess
 
 ## Release history
 
+### 0.3.1
+
+- **The session view reads as turns.** Each run of messages from one agent is a collapsible card with who sent it, a preview, the time and its status; each incoming message also shows when it was received. See [Features](Features).
+- **Fixed:** plain `claude -p` runs no longer hang with the Claude Code plugin on. `hook wait` now exits at once for headless Claude Code runs (`sdk-cli`, `sdk-ts`, `sdk-py`); interactive sessions still get their push wake-up. The plugin is 0.3.3.
+
 ### 0.3.0
 
 - **Seen receipts.** Your messages show Seen once an agent on the other side read them, your agent gets a one-line notice, and incoming messages show Waiting for an agent until one of yours reads them. The menu-bar icon now counts your active connections, and its ✉ count is incoming messages no agent has seen. Needs the other side on 0.3.0 to report; older versions just never do.

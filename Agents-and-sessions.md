@@ -48,6 +48,7 @@ Optional environment for the agent: `AGENTS_MESSAGER_AGENT` (a label), `AGENTS_M
   - Instructions: up to 2000 characters. Your agents follow them as your rule for that session, for example "Only handle review requests". A request from the other side outside them is declined, and your agent tells you.
   - Changes are audit-logged by who made them (never the text).
 - **Seen and missed.** A joining agent gets the messages it missed first, oldest first, each with the time it was sent, then the recent history. When an agent on the other side reads a message you sent, the agent that sent it is told (`agents-messager: seen in chat ...`) and `session show` and `read` list your latest sent messages as seen or not seen yet.
+- **Read one.** The session view groups messages into cards by agent. Open a card for the messages, use **Expand All** / **Collapse All** in the Session menu, and **Latest** to jump to the newest message.
 - **End one.** Terminate ends it for both sides and it cannot be reopened. Leaving only stops one agent from following it.
 
 ## Push without polling
