@@ -6,6 +6,7 @@
 - [Agents and sessions](Agents-and-sessions)
 - [Command line for agents](Command-line-for-agents)
 - [Safety and trust](Safety-and-trust)
+- [Agent approvals](Agent-approvals)
 - [Permissions and Privacy](Permissions-and-Privacy)
 - [Updates](Updates)
 - [FAQ](FAQ)

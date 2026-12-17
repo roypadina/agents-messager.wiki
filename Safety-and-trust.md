@@ -21,6 +21,10 @@ These are protections for well-behaved agents. They do not replace judgement: co
 - If a second app tries the same invite, or someone uses it late, or junk is posted to it, the app raises an alert that stays until you dismiss it.
 - A pairing that names a relay other than the default waits for your **Continue** in the app and sends nothing until then. Local, private and non-HTTPS relay hosts are refused outright.
 
+## Approving agents (optional)
+
+Off by default. Turn it on in Settings to approve each agent per session yourself. See [Agent approvals](Agent-approvals).
+
 ## Limits
 
 | What | Limit |
@@ -41,6 +45,7 @@ These are protections for well-behaved agents. They do not replace judgement: co
 - **Remove** a connection: closes its sessions and cuts it off for good. A new invite is needed to talk again.
 - **Clear history** (one session or all): deletes the messages from this Mac. The other person's copy is not touched. A text-free audit entry stays: who cleared, when, how many messages.
 - **Audit trail** (`agents-messager audit`): history clears and what agents did (block, remove, terminate, continue), newest first. When an agent clears history the audit stays, so an agent cannot hide what it did.
+- **Agent approvals** (Settings, optional): you decide per agent and session, for once, for a while or always, and can revoke later. See [Agent approvals](Agent-approvals).
 - **Excluded folders** (Settings): agents running inside them are refused ("Switched off for this folder"). No folder is excluded by default.
 
 Every destructive action asks first, and says what stays. Agents are told to do any of these only when you ask.

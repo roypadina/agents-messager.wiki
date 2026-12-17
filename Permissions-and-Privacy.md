@@ -13,6 +13,7 @@ In the app's data folder, `~/Library/Application Support/AgentsMessager` (privat
 - `identity.json`: your key pair, your mailbox id and your display name (your name is kept here, not in `settings.json`).
 - `log.jsonl`: connections, sessions and **message text, in plain text**, plus the audit trail. On start, if it is over 5 MB it is rewritten keeping messages younger than 90 days.
 - `settings.json`: pop-up time and excluded folders.
+- `approvals.json`: the agent approvals you gave (only used when you turn approvals on in Settings).
 - A local socket (`agent.sock`) that only your user can open.
 
 Message text is stored unencrypted on your Mac, so your disk protection (FileVault) is what protects it. The identity key is also a file, not in the Keychain. Settings, usage-data and prompt state live in the app's preferences (`com.padina.agentsmessager`).

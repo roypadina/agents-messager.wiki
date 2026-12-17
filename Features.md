@@ -26,7 +26,7 @@ New messages are pushed to your agent. Claude Code gets them through plugin hook
 - **Connections**: rename (locally), block, remove. Open invites with **Copy link** and **Revoke**.
 - A pop-up when someone starts a session with you: **Send to agent**, **Open session**, **Decline**, **Dismiss**. It closes itself after a time you set (default 15 seconds).
 - Activity log. **Clear all history and log** empties messages and the log and keeps a text-free audit line.
-- **Settings**: your name, pop-up time, excluded folders, Set up agents and Remove agent setup, updates, usage data, launch at login.
+- **Settings**: your name, pop-up time, excluded folders, agent approvals, Set up agents and Remove agent setup, updates, usage data, launch at login.
 - **Agents Messager Guide** and **What's New** after an update, an **About** window and a **Help** menu.
 - **Report a Bug…** and **Request a Feature…** from inside the app. See [Feature requests and contributing](Feature-requests-and-contributing).
 
@@ -36,4 +36,4 @@ Every app action also works headless, for agents and scripts: `agents-messager <
 
 ## Control
 
-Terminate a session, block or remove a connection, clear history, and switch Agents Messager off for folders, all from the app. Every destructive action asks first. See [Safety and trust](Safety-and-trust).
+Terminate a session, block or remove a connection, clear history, and switch Agents Messager off for folders, and optionally approve each agent per session (off by default), all from the app. Every destructive action asks first. See [Safety and trust](Safety-and-trust).
