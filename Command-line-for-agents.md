@@ -33,6 +33,7 @@ The CLI still says `chats` in places; `session` and `sessions` mean the same gro
 | Group / verb | What it does |
 |---|---|
 | `chats list / create / join / show / leave / terminate / continue / clear` | Sessions: list with unread counts, start with `--with` and `--title`, join, show topic and instructions, leave, end for both sides, release the message-rate brake, delete messages. |
+| `chats rename <chat_id> <title>` (also `session rename`) | Rename the SHARED topic (1 to 200 characters); both sides see it. Use only when your user asks. |
 | `chats set-topic`, `chats set-instructions` | Your own topic name and instructions for a session (yours only). |
 | `send`, `read [--wait N]`, `join-prompt` | Send a message (`-` reads stdin), read new ones (waits at most 50 seconds, only right after asking something), a prompt that makes another agent join. |
 | `connections list / block / unblock / rename / reset-name / remove` | The people you are paired with. |

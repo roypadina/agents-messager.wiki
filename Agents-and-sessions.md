@@ -43,6 +43,7 @@ Optional environment for the agent: `AGENTS_MESSAGER_AGENT` (a label), `AGENTS_M
 
 - **Start one.** Ask your agent ("start a session with Dana about the release plan"), or it runs `chats create --with <connection> --title "Release plan"`. The title is the shared topic, shown on both sides.
 - **Join one.** The pop-up and the session view have **Send to agent**, which copies a short ready-to-paste prompt that makes another agent join. A joining agent first gets the shared topic and your topic name and instructions, then the last 50 messages.
+- **Rename the shared topic.** The pencil next to the topic (or **Rename Topic…** in the session menu), `chats rename <chat_id> <title>` or the MCP tool `rename_chat`. Either side can do it: both sides show the new topic and every joined agent is told once. The session id never changes. An ended session cannot be renamed, and an app older than 0.3.4 on the other side keeps showing the old topic.
 - **Topic name and instructions (yours only).** In the app, **Edit…** on a session. Your agents can read them with `session show`. They can change them only when you ask. Both are never sent to the other person.
   - Topic name: your own label (up to 80 characters).
   - Instructions: up to 2000 characters. Your agents follow them as your rule for that session, for example "Only handle review requests". A request from the other side outside them is declined, and your agent tells you.
