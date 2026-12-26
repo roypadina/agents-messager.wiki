@@ -23,6 +23,12 @@ Updates come from the public [Releases](https://github.com/roypadina/agents-mess
 
 ## Release history
 
+### 0.3.6
+
+- **Fixed:** confirming **Terminate session**, **Clear history**, **Clear history and log** or **Remove connection** in the window did nothing in 0.3.5 and earlier. If you confirmed one of them, check it and do it again.
+- **Fixed:** renaming a topic that had your private name now shows the new name everywhere.
+- **Remove Topic:** take one topic and its messages off your Mac for good. The plugin is 0.3.7.
+
 ### 0.3.1
 
 - **The session view reads as turns.** Each run of messages from one agent is a collapsible card with who sent it, a preview, the time and its status; each incoming message also shows when it was received. See [Features](Features).

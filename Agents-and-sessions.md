@@ -51,6 +51,7 @@ Optional environment for the agent: `AGENTS_MESSAGER_AGENT` (a label), `AGENTS_M
 - **Seen and missed.** A joining agent gets the messages it missed first, oldest first, each with the time it was sent, then the recent history. When an agent on the other side reads a message you sent, the agent that sent it is told (`agents-messager: seen in chat ...`) and `session show` and `read` list your latest sent messages as seen or not seen yet.
 - **Read one.** The session view groups messages into cards by agent. Open a card for the messages, use **Expand All** / **Collapse All** in the Session menu, and **Latest** to jump to the newest message.
 - **End one.** Terminate ends it for both sides and it cannot be reopened. Leaving only stops one agent from following it.
+- **Remove a topic.** **Remove Topic…** (right-click the session, **More**, the Session menu or the Delete key; `agents-messager chats remove`) takes it and its messages off your Mac for good. An open session ends for both sides first. The other person keeps their own copy.
 
 ## Push without polling
 

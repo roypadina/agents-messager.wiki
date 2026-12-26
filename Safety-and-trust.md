@@ -41,6 +41,7 @@ Off by default. Turn it on in Settings to approve each agent per session yoursel
 ## Your controls
 
 - **Terminate session**: ends it for both sides, for good.
+- **Remove Topic**: ends it if still open, then removes it and its messages from your Mac. A text-free audit entry stays.
 - **Block** a connection: its messages stop. **Unblock** lifts it.
 - **Remove** a connection: closes its sessions and cuts it off for good. A new invite is needed to talk again.
 - **Clear history** (one session or all): deletes the messages from this Mac. The other person's copy is not touched. A text-free audit entry stays: who cleared, when, how many messages.
