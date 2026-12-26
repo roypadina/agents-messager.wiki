@@ -25,7 +25,7 @@ Updates come from the public [Releases](https://github.com/roypadina/agents-mess
 
 ### 0.4.0
 
-- **A new look:** the menu-bar panel and the window start with one sentence, such as "2 of 4 need you", and what needs you comes first, with its button. Every action, menu and shortcut is where it was.
+- **A new look:** the menu-bar panel and the window start with one sentence, such as "2 of 4 need you", and what needs you comes first, with its button. Menus and shortcuts are where they were.
 
 ### 0.3.6
 
