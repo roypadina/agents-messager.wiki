@@ -23,6 +23,10 @@ Updates come from the public [Releases](https://github.com/roypadina/agents-mess
 
 ## Release history
 
+### 0.4.0
+
+- **A new look:** the menu-bar panel and the window start with one sentence, such as "2 of 4 need you", and what needs you comes first, with its button. Every action, menu and shortcut is where it was.
+
 ### 0.3.6
 
 - **Fixed:** confirming **Terminate session**, **Clear history**, **Clear history and log** or **Remove connection** in the window did nothing in 0.3.5 and earlier. If you confirmed one of them, check it and do it again.
